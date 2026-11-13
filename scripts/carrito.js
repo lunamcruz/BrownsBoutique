@@ -253,3 +253,20 @@ function enviarPedidoWhatsApp() {
   const url = `https://api.whatsapp.com/send?phone=${TELEFONO_WHATSAPP}&text=${encodeURIComponent(mensaje)}`;
   window.location.href = url;
 }
+// --- MANEJADOR GLOBAL PARA EL BUSCADOR DEL FOOTER HACIA WHATSAPP ---
+document.addEventListener("submit", function(e) {
+  const form = e.target.closest("#footer-whatsapp-form");
+  if (form) {
+    e.preventDefault();
+    const input = document.getElementById("footer-wa-input");
+    const texto = input ? input.value.trim() : "";
+    
+    if (texto !== "") {
+      const telefono = "527971227699";
+      const mensaje = `¡Hola! Estaba viendo su página y me gustaría preguntar por: ${texto}`;
+      const url = `https://api.whatsapp.com/send?phone=${telefono}&text=${encodeURIComponent(mensaje)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+      input.value = "";
+    }
+  }
+});
