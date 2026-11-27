@@ -533,3 +533,116 @@ img {
   text-transform: uppercase;
   z-index: 2;
 }
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 34px 16px 24px;
+  }
+
+  .hero-container {
+    width: 100%;
+    gap: 18px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .subheading {
+    justify-content: flex-start;
+    margin-bottom: 8px;
+    font-size: 0.72rem;
+  }
+
+  .hero-title {
+    max-width: 100%;
+    font-size: clamp(3.1rem, 16vw, 4.2rem);
+    line-height: 0.9;
+    letter-spacing: -5px;
+    text-align: left;
+  }
+
+  .hero-description {
+    max-width: 330px;
+    margin: 14px auto 16px;
+    font-size: 0.82rem;
+  }
+
+  .hero-buttons {
+    gap: 8px;
+  }
+
+  .btn-hero-primary,
+  .btn-secondary {
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 0.72rem;
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+  }
+
+  .hero-img {
+    width: min(390px, 112%);
+    max-width: 112%;
+    max-height: 390px !important;
+  }
+
+  .badge-discount {
+    right: 4px;
+    bottom: 150px;
+    width: 92px;
+    height: 92px;
+    padding: 6px;
+  }
+
+  .badge-discount span,
+  .badge-discount strong {
+    font-size: 0.86rem;
+  }
+
+  .features-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 14px 10px;
+    margin-top: 8px;
+    padding: 14px 10px;
+    border-radius: 14px;
+  }
+
+  .feature-item {
+    min-width: 0;
+    gap: 7px;
+  }
+
+  .icon-circle {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .feature-text {
+    min-width: 0;
+    font-size: 0.68rem;
+  }
+
+  .feature-text strong,
+  .feature-text span {
+    overflow-wrap: anywhere;
+  }
+
+  .catalogo-section {
+    padding: 36px 16px;
+  }
+
+  .catalogo-header h2 {
+    font-size: 1.55rem;
+  }
+
+  .productos-grid {
+    grid-template-columns: 1fr;
+  }
+}
